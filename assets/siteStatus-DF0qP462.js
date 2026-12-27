@@ -1,0 +1,1 @@
+var e=[`confirmed`,`waiting`,`returned`,`unsent`],t=e=>e===`pending`||e===`submitted`||e===`partial`?`waiting`:e===`rejected`?`returned`:!e||e===`draft`||e===`none`?`unsent`:`confirmed`,n={confirmed:`pill-paid`,waiting:`pill-sub`,returned:`pill-rej`,unsent:`pill-inv`};export{e as n,t as r,n as t};
